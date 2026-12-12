@@ -211,6 +211,13 @@ body.has-cursor button{ cursor:none; }
 }
 body.dark-mode .site-header.is-scrolled{ background:rgba(23,26,29,.86); }
 .site-header.is-scrolled::after{ opacity:1; }
+body.menu-open .site-header{
+  z-index:8600;
+  background:rgba(245,240,230,.94);
+  backdrop-filter:blur(14px) saturate(1.1);
+  -webkit-backdrop-filter:blur(14px) saturate(1.1);
+}
+body.dark-mode.menu-open .site-header{ background:rgba(23,26,29,.94); }
 
 .header-inner{
   width:100%;
