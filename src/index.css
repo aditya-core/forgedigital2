@@ -1,0 +1,15 @@
+/* ==========================================================================
+   FORGE DIGITAL — STYLESHEET INDEX
+   Pure CSS3, organised by responsibility. Imported in document order.
+   ========================================================================== */
+
+/* 1. Design tokens, reset, typography, primitives, reduced-motion */
+@import "./styles/base.css";
+/* 2. Header + navigation + mobile menu */
+@import "./styles/header.css";
+/* 3. Hero: cinematic sky, planet, mountains, content, entrance */
+@import "./styles/hero.css";
+/* 4. About, Community, Products, Pricing, FAQ, Quote */
+@import "./styles/sections.css";
+/* 5. Footer */
+@import "./styles/footer.css";
